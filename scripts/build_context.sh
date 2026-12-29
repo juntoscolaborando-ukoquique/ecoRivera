@@ -14,7 +14,7 @@
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-OUTPUT="$REPO_ROOT/../PROJECT_CONTEXT.md"
+OUTPUT="$REPO_ROOT/../ecorivera_project_context.md"
 
 # ---------------------------------------------------------------------------
 # Files/dirs to exclude (relative to repo root, matched with grep -E)
