@@ -4,7 +4,7 @@
 # source code and documentation, formatted for consumption by an AI agent.
 #
 # Usage:  bash scripts/build_context.sh
-# Output: docs/PROJECT_CONTEXT.md  (overwritten on every run)
+# Output: ../PROJECT_CONTEXT.md  (one level above the repo root, overwritten on every run)
 #
 # Rules:
 #   - Skips .env (secrets), binary files, images, .git, and node_modules.
@@ -14,7 +14,7 @@
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-OUTPUT="$REPO_ROOT/docs/PROJECT_CONTEXT.md"
+OUTPUT="$REPO_ROOT/../PROJECT_CONTEXT.md"
 
 # ---------------------------------------------------------------------------
 # Files/dirs to exclude (relative to repo root, matched with grep -E)
